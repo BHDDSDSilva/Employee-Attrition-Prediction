@@ -1,0 +1,30 @@
+# Python
+**pycache**/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Streamlit Cache
+.streamlit/
+
+# Python cache
+.pytest_cache/
+
+# Model cache
+*.log
