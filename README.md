@@ -2,7 +2,7 @@
 
 ## Module: COM763 – Advanced Machine Learning
 
-**Student ID:** 22014577
+**Student ID:** 22014577 <br>
 **Student Name:** BHDDSDSilva
 
 ---
@@ -178,7 +178,7 @@ The application will open automatically in your web browser.
 
 # Author
 
-**Student ID:** 22014577
-**Student Name:** BHDDSDSilva
-**Module:** COM763 – Advanced Machine Learning
+**Student ID:** 22014577 <br>
+**Student Name:** BHDDSDSilva <br>
+**Module:** COM763 – Advanced Machine Learning <br>
 **Assessment title:** Portfolio Task 1 
