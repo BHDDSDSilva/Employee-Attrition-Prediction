@@ -4,7 +4,7 @@ import joblib
 
 st.set_page_config(
     page_title="Employee Attrition Prediction",
-    page_icon="📊",
+    page_icon="🎯",
     layout="wide"
 )
 
@@ -14,24 +14,25 @@ scaler = joblib.load("scaler.pkl")
 label_encoders = joblib.load("label_encoders.pkl")
 
 
-st.sidebar.title("COM763 Project")
+st.sidebar.title("COM763 – Advanced Machine Learning")
 
 st.sidebar.info(
     """
-Employee Attrition Prediction
+* Project: Employee Attrition Prediction
 
-Model:
-Logistic Regression
+* Model: Logistic Regression
 
-Student ID:
-22014577
+* Student ID: 22014577
 
-MSc Computing
+* Student Name: BHDDSDSilva
+
+* Assessment Title: Portfolio Task 1 
+
 """
 )
 
 
-st.title("📊 Employee Attrition Prediction System")
+st.title("📊 Employee Attrition Prediction System 📉")
 
 st.markdown(
 """
@@ -43,7 +44,7 @@ using the trained Logistic Regression model.
 st.divider()
 
 
-st.subheader("Employee Information")
+st.subheader("👥 Employee Information")
 
 col1, col2 = st.columns(2)
 
@@ -262,7 +263,6 @@ predict = st.button("Predict Employee Attrition")
 
 if predict:
 
-    # Encode categorical variables
     business_travel = label_encoders["BusinessTravel"].transform([business_travel])[0]
 
     department = label_encoders["Department"].transform([department])[0]
@@ -320,17 +320,17 @@ if predict:
 
     st.divider()
 
-    st.subheader("Prediction Result")
+    st.subheader("📋 Prediction Result")
 
     if prediction[0] == 1:
 
-        st.error("⚠️ Employee is likely to Leave the Company")
+        st.error("🚨 The employee is at risk of leaving the company")
 
     else:
 
-        st.success("✅ Employee is likely to Stay with the Company")
+        st.success("🟢 The employee is likely to stay with the company.")
 
-    st.subheader("Prediction Probability")
+    st.subheader("📈 Prediction Confidence")
 
     stay = probability[0][0]
     leave = probability[0][1]
@@ -341,6 +341,6 @@ if predict:
 
     st.progress(float(leave))
 
-    st.subheader("Input Summary")
+    st.subheader("📝 Input Summary")
 
     st.dataframe(input_data)

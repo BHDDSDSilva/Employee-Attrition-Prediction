@@ -1,18 +1,19 @@
 # Employee Attrition Prediction using Machine Learning
 
-## MSc Computing – COM763 Machine Learning Project
+## Module: COM763 – Advanced Machine Learning
 
 **Student ID:** 22014577
+**Student Name:** BHDDSDSilva
 
 ---
 
 # Project Overview
 
-Employee attrition is one of the major challenges faced by organizations. Losing experienced employees can increase recruitment costs, reduce productivity, and affect overall business performance.
+Employee attrition is one of the biggest problems that organizations face. Losing experienced employees can lead to higher costs of recruiting new staff and decreased productivity.
 
-This project develops a Machine Learning model capable of predicting whether an employee is likely to leave the company based on various demographic, job-related, and performance-related factors.
+This research project proposes a Machine Learning model which is able to predict whether an employee will leave the company based on multiple variables related to demographics, job description, and performance indicators.
 
-The final solution includes a trained Logistic Regression model and a professional Streamlit web application for real-time employee attrition prediction.
+In addition to the machine learning model itself, the end solution consists of a professionally created Streamlit web application for attrition prediction.
 
 ---
 
@@ -115,13 +116,13 @@ The Logistic Regression model was selected as the final model because it provide
 Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/COM763-Employee-Attrition-Prediction.git
+git clone https://github.com/BHDDSDSilva/Employee-Attrition-Prediction.git
 ```
 
 Move into the project directory:
 
 ```bash
-cd COM763-Employee-Attrition-Prediction
+cd 22014577_BHDDSDSilva_COM763_Employee-Attrition-Prediction_Project
 ```
 
 Install required libraries:
@@ -178,9 +179,6 @@ The application will open automatically in your web browser.
 # Author
 
 **Student ID:** 22014577
-
-MSc Computing
-
-COM763 – Machine Learning
-
-University Project
+**Student Name:** BHDDSDSilva
+**Module:** COM763 – Advanced Machine Learning
+**Assessment title:** Portfolio Task 1 
