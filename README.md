@@ -181,4 +181,4 @@ The application will open automatically in your web browser.
 **Student ID:** 22014577 <br>
 **Student Name:** BHDDSDSilva <br>
 **Module:** COM763 – Advanced Machine Learning <br>
-**Assessment title:** Portfolio Task 1 
+**Assessment Title:** Portfolio Task 1 
